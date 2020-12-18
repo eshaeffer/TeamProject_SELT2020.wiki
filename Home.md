@@ -11,4 +11,6 @@ The retrospective was completed at the end of each sprint. This was meant to for
 
 [retro](https://github.com/eshaeffer/TeamProject_SELT2020/wiki/Sprint3Retro)
 ### Meeting Minutes
-(minutes)[]
+The meeting minutes tracked how often we met, for how long, and what was discussed.
+
+[minutes](https://github.com/eshaeffer/TeamProject_SELT2020/wiki/MeetingMinutes)
