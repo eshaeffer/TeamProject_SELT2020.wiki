@@ -4,6 +4,7 @@ Software engineering languages and tools is a class that is designed to simulate
 
 ### Example Summary
 The summary was meant to give a brief overview of what we had accomplished during each sprint. It includes testing: passing acceptance testing  and code coverage as well as snapshots of our minimum viable product(MVP).
+
 [summary](https://github.com/eshaeffer/TeamProject_SELT2020/wiki/ExampleSummary)
 ### Example Retrospective
 [retro](https://github.com/eshaeffer/TeamProject_SELT2020/wiki/Sprint3Retro)
