@@ -58,9 +58,8 @@ With the issues listed above most of them were completed before we finished our 
 ![](https://raw.githubusercontent.com/eshaeffer/TeamProject_SELT2020/main/images/codeCoverage-sp3.png)
 
 # MVP
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+![](https://raw.githubusercontent.com/eshaeffer/TeamProject_SELT2020/main/images/signup-form.png)
+![](https://raw.githubusercontent.com/eshaeffer/TeamProject_SELT2020/main/images/room-index.png)
+![](https://raw.githubusercontent.com/eshaeffer/TeamProject_SELT2020/main/images/room-show.png)
+![](https://raw.githubusercontent.com/eshaeffer/TeamProject_SELT2020/main/images/pusher-popup.png)
+![](https://raw.githubusercontent.com/eshaeffer/TeamProject_SELT2020/main/images/trade-feature.png)
