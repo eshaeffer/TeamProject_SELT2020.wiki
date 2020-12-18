@@ -8,6 +8,7 @@ The summary was meant to give a brief overview of what we had accomplished durin
 [summary](https://github.com/eshaeffer/TeamProject_SELT2020/wiki/ExampleSummary)
 ### Example Retrospective
 The retrospective was completed at the end of each sprint. This was meant to force us to reflect on what went well, and what could be improved.
+
 [retro](https://github.com/eshaeffer/TeamProject_SELT2020/wiki/Sprint3Retro)
 ### Meeting Minutes
 (minutes)[]
